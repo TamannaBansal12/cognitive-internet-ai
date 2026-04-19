@@ -1,0 +1,11 @@
+langchain==0.2.14
+langchain-core==0.2.33
+langgraph
+langchain-ollama
+chromadb
+python-dotenv==1.0.1
+streamlit==1.37.1
+graphviz>=0.19.0
+plotly
+tqdm==4.66.4
+pypdf
